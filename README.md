@@ -11,6 +11,7 @@ Welcome to my GitHub profile! I'm a Computer Science student passionate about pr
 - 🌱 Currently learning Python, DSA and React
 - 🚀 Building projects and improving my development skills
 - 🎯 Working towards becoming a Software Engineer
+- 🔍 Exploring new technologies, tools, concepts and development approaches.
 
 ## 🛠️ Technical Skills
 
