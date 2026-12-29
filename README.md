@@ -74,6 +74,23 @@ A Python project for student management.
 - [LinkedIn](https://www.linkedin.com/in/sunkari-maheswari-5b1538371/)
 - [GitHub](https://github.com/Maheswari663)
 
+## 🤝 Let's Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maheswari663)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+
+## 👀 Profile Visitors
+
+![Profile Views](https://komarev.com/ghpvc/?username=Maheswari663&color=blueviolet&style=for-the-badge)
+
+## 💻 My Coding Journey
+
+- Consistently practicing programming.
+- Improving problem-solving and logical thinking.
+- Working on personal and learning projects.
+- Exploring new technologies and building new skills.
+
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Maheswari663&show_icons=true&theme=tokyonight)
