@@ -4,6 +4,10 @@
 
 Welcome to my GitHub profile! I'm a Computer Science student passionate about programming, problem-solving, and building practical applications.
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=B.Tech+CSE+Student;Aspiring+Software+Engineer;Passionate+about+Technology;Always+Learning+Something+New" />
+</p>
+
 ## 👩‍💻 About Me
 
 - 🎓 B.Tech Computer Science and Engineering student
@@ -97,6 +101,20 @@ A Python project for student management.
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Maheswari663&layout=compact&theme=tokyonight)
 
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=Maheswari663&theme=tokyonight)
+
 ---
 
+## ✨ My Philosophy
+
+"Keep learning, keep building, and keep growing."
+
+Every project is an opportunity to learn something new.
+
 ⭐ Thanks for visiting my profile!
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+</p>
