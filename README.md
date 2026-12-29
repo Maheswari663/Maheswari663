@@ -74,6 +74,12 @@ A Python project for student management.
 - [LinkedIn](https://www.linkedin.com/in/sunkari-maheswari-5b1538371/)
 - [GitHub](https://github.com/Maheswari663)
 
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Maheswari663&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Maheswari663&layout=compact&theme=tokyonight)
+
 ---
 
 ⭐ Thanks for visiting my profile!
